@@ -1,5 +1,5 @@
 import subprocess
-
+#Utilizei isto para rodar o código do aluno!
 # Run a command string and capture its text output
 result = subprocess.run(
     f"python3 args.py {1} {2} {3}",          # Use "dir" on Windows
