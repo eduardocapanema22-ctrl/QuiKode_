@@ -1,3 +1,5 @@
+import subprocess
+
 def executar_codigo(codigo, entrada):
     #Esta função foi uma mistura de uma que encontrei na internet com alterações pequenas feitas pelo ChatGPT.
     if not entrada.endswith('\n'):
